@@ -1,0 +1,16 @@
+Display items:
+ Shopping Cart Items:
+ Item-ID	Item-Name	Price	Quantity
+ 7					0.00	7
+ 9			Celery		1.25	2
+ 0			Cabbage		3.50	6
+ 8			Asparagus		2.00	3
+ 3			Cherry		2.25	5
+ 1			Blueberry		1.25	1
+ 6			Avocado		0.99	9
+ 2			Parsnip		1.25	6
+ 0			Orange		2.75	8
+ 2			Apple		2.25	9
+ 3			Carrot		1.50	3
+Number of Items: 59
+Total payment: $18.99
